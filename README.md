@@ -6,7 +6,7 @@ A web-based visualization of Calgary buildings using the Property Assessments Va
 ![Showcase Gif](docs/demo.gif)
 ## Features
 - **3D Visualization**: Buildings rendered in Three.js based on City of Calgary's *Current Year Property Assessments* dataset. 
-- **AI-Powered Queries**: Natural language queries to visually filter buildings using Hugging Face LLM
+- **AI-Powered Queries**: Natural-language search using an LLM (DeepSeek V3.2 via Hugging Face) with a regex fallback to visually filter buildings
 - **Interactive Data**: Click buildings to view detailed information (Type, Assessed value, Zoning, etc.)
 - **Color-Coded Properties**: For viewing comfort, there's visual distinction between Commercial, Residential and Industrial buildings.
 
@@ -18,7 +18,7 @@ A web-based visualization of Calgary buildings using the Property Assessments Va
 ## Tech Stack
 - **Frontend**: React, Three.js (@react-three/fiber), Vite
 - **Backend**: Python, Flask
-- **AI**: Hugging Face Inference API (Mistral-7B)
+- **AI**: Hugging Face Inference API (DeepSeek V3.2) with regex fallback
 - **Data**: City of Calgary's *Current Year Property Assessments* dataset.
 ## Prerequisites
 - Node.js 18+ and npm
